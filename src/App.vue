@@ -46,11 +46,12 @@ const initTheme = () => {
   }
 }
 
-const handleScrollTo = (id: SectionId) => {
-  const el = document.getElementById(id)
+const handleScrollTo = (id: string) => {
+  const sectionId = id as SectionId
+  const el = document.getElementById(sectionId)
   if (el) {
     el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    activeSection.value = id
+    activeSection.value = sectionId
   }
 }
 
